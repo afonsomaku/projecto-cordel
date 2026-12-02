@@ -55,7 +55,7 @@ section {
     padding-left: 30px;
     line-height: 2em;
     font-family: var(--fonte3);
-    font-size: 3vw;
+    font-size: 3.5vw;
 }
 
 section > p {
@@ -95,4 +95,5 @@ footer {
     padding: 10px;
     text-align: center;
     color: white;
+    font-size: 15px;
 }
